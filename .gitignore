@@ -1,0 +1,10 @@
+node_modules
+game.js
+__pycache__
+*.png
+*.jpg
+replay/
+frames/
+a02/base
+a02/move
+a02/effects
